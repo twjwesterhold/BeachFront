@@ -16,6 +16,10 @@ namespace Player
         private DialogueManager _dialogueManager;
         private UIManager _uiManager;
         private Animator _animator;
+        private Collider2D _collider;
+        private SpriteRenderer _spriteRenderer;
+        
+        public bool IsLocked { get; set; }
 
         private void Awake()
         {
@@ -23,6 +27,8 @@ namespace Player
             _dialogueManager = FindAnyObjectByType<DialogueManager>();
             _uiManager = FindAnyObjectByType<UIManager>();
             _animator = GetComponent<Animator>();
+            _collider = GetComponent<Collider2D>();
+            _spriteRenderer = GetComponent<SpriteRenderer>();
             
             SpawnPoint[] spawnPoints = FindObjectsByType<SpawnPoint>();
             if (spawnPoints != null)
@@ -41,7 +47,8 @@ namespace Player
         private void Update()
         {
             if (_dialogueManager is not null && _dialogueManager.IsDialogueActive
-                || _uiManager is not null && _uiManager.IsInventoryOpen)
+                || _uiManager is not null && _uiManager.IsInventoryOpen
+                || IsLocked)
             {
                 return;
             }
@@ -72,11 +79,22 @@ namespace Player
         private void FixedUpdate()
         {
             if (_dialogueManager is not null && _dialogueManager.IsDialogueActive
-                || _uiManager is not null && _uiManager.IsInventoryOpen)
+                || _uiManager is not null && _uiManager.IsInventoryOpen
+                || IsLocked)
             {
                 return;
             }
             _rigidbody.MovePosition(_rigidbody.position + _currentDirection * (moveSpeed * Time.fixedDeltaTime));
+        }
+        
+        public void Lock()
+        {
+            IsLocked = true;
+            _currentDirection = Vector2.zero;
+            _animator.SetFloat("MoveX", 0);
+            _animator.SetFloat("MoveY", 0);
+            _collider.enabled = false;
+            _spriteRenderer.sortingOrder++;
         }
     }
 }
