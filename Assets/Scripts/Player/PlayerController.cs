@@ -95,6 +95,7 @@ namespace Player
             _animator.SetFloat("MoveY", 0);
             _collider.enabled = false;
             _spriteRenderer.sortingOrder++;
+            _animator.SetTrigger("Drink");
         }
     }
 }
