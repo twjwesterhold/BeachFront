@@ -2,7 +2,7 @@
 
 A small top-down Unity practice project: buy, sell, and trade your way through a beach town to earn a piña colada, then enjoy it in a lounge chair.
 
-![Screenshot](docs/Screenshot.png)
+![Screenshot](assets/docs/Screenshot.png)
 
 ## The goal
 
