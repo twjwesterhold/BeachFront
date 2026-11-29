@@ -16,11 +16,6 @@ Tim wants a piña colada. Getting there takes a chain of trades across the beach
 | E | Interact, advance dialogue, confirm |
 | I | Open or close inventory |
 
-## Play it
-
-Download the macOS build from the [Releases page](link-to-release) and unzip it.
-(Or open the project in Unity [version] and press Play from any scene.)
-
 ## Built with
 
 - Unity [version], 2D URP
