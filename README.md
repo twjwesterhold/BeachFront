@@ -2,7 +2,7 @@
 
 A small top-down Unity practice project: buy, sell, and trade your way through a beach town to earn a piña colada, then enjoy it in a lounge chair.
 
-![Screenshot](assets/docs/Screenshot.png)
+![Screenshot](Assets/Docs/Screenshot.png)
 
 ## The goal
 
@@ -24,7 +24,7 @@ Tim wants a piña colada. Getting there takes a chain of trades across the beach
 
 ## Notes
 
-This was a practice project for learning dialogue, shop, and scene-management systems. A full write-up of what I learned is in [docs/WRITEUP.md](docs/WRITEUP.md).
+This was a practice project for learning dialogue, shop, and scene-management systems. A full write-up of what I learned is in [Assets/Docs/WRITEUP.md](docs/WRITEUP.md).
 
 ## Credits
 
