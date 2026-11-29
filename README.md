@@ -24,7 +24,7 @@ Tim wants a piña colada. Getting there takes a chain of trades across the beach
 
 ## Notes
 
-This was a practice project for learning dialogue, shop, and scene-management systems. A full write-up of what I learned is in [Assets/Docs/WRITEUP.md](docs/WRITEUP.md).
+This was a practice project for learning dialogue, shop, and scene-management systems. A full write-up of what I learned is in [WRITEUP.md](Assets/Docs/WRITEUP.md).
 
 ## Credits
 
